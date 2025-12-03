@@ -1,4 +1,0 @@
-recursive-include nunchaku_ops *.py
-recursive-include nunchaku_ops/csrc *.cpp *.h *.hpp *.ipp *.cu *.cuh
-
-include LICENCE.txt

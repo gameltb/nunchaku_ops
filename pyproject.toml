@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling", "torch", "numpy", "setuptools"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nunchaku_ops"
+version = "0.0.1beta1"
+authors = [
+  { name="MIT HAN Lab", email="hanlab@mit.edu" },
+]
+description = "Nunchaku is an inference engine designed for 4-bit diffusion models"
+readme = "README.md"
+license = { file="LICENCE.txt" }
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+  "torch",
+]
+
+[tool.hatch.build.hooks.custom]
+path = "hatch_build.py"
+
+[tool.hatch.build.targets.wheel]
